@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Responsive weather sunrise and sunset progress card UI.">
+<title>Weather Card UI Upgrade</title><link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero"><h1>WEATHER CARD UI UPGRADE</h1><p>HTML | CSS</p></header>
+  <section class="demo">
+    <h2>BASIC WEATHER CARD UI</h2>
+    <article class="basic-card" aria-label="Basic sunrise and sunset times">
+      <div class="basic-head">
+        <div><span class="sunrise-icon">☀</span><span>Sunrise</span></div>
+        <div><span class="sunset-icon">◒</span><span>Sunset</span></div>
+      </div>
+      <div class="basic-line"><span class="basic-marker">☀</span></div>
+      <div class="basic-times"><strong>6:05 am</strong><strong>6:53 pm</strong></div>
+    </article>
+  </section>
+
+  <section class="demo premium-demo">
+    <h2>PREMIUM WEATHER CARD UI</h2>
+    <article class="premium-card" aria-label="Interactive premium sunrise and sunset progress card">
+      <div class="premium-head">
+        <div class="premium-item"><span class="icon-circle">☀</span><span>Sunrise</span></div>
+        <div class="premium-item"><span class="icon-circle">☀</span><span>Sunset</span></div>
+      </div>
+      <div class="sky-cloud cloud-one">☁</div><div class="sky-cloud cloud-two">☁</div>
+      <div class="premium-progress">
+        <div class="premium-track"><span class="progress-fill"></span></div>
+        <input class="day-slider" type="range" min="0" max="100" value="48" aria-label="Day progress from sunrise to sunset">
+        <div class="premium-sun" aria-hidden="true">☀</div>
+      </div>
+      <div class="premium-times">
+        <div><strong>6:05 am</strong><span class="period">Morning</span></div>
+        <div class="progress-pill"><span>☀</span><span class="progress-copy">Day Progress</span></div>
+        <div class="right-time"><strong>6:53 pm</strong><span class="period">Evening</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="code-preview" aria-label="HTML and CSS source preview">
+    <div class="code-window"><div class="window-bar"><i></i><i></i><i></i><span>HTML</span></div>
+<pre><code>&lt;section class="premium-card"&gt;
+  &lt;div class="premium-head"&gt;
+    &lt;div class="premium-item"&gt;
+      &lt;div class="icon-circle"&gt;☀&lt;/div&gt;
+      &lt;span&gt;Sunrise&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;div class="premium-item"&gt;
+      &lt;div class="icon-circle"&gt;☀&lt;/div&gt;
+      &lt;span&gt;Sunset&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="premium-progress"&gt;
+    &lt;div class="premium-track"&gt;
+      &lt;div class="premium-sun"&gt;☀&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="premium-times"&gt;
+    &lt;strong&gt;6:05 am&lt;/strong&gt;
+    &lt;span&gt;Day Progress&lt;/span&gt;
+    &lt;strong&gt;6:53 pm&lt;/strong&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre></div>
+    <div class="code-window"><div class="window-bar"><i></i><i></i><i></i><span>CSS</span></div>
+<pre><code>.premium-track {
+  height: 12px;
+  border-radius: 30px;
+  background: linear-gradient(
+    90deg, #b9d7ff, #287cf5);
+  box-shadow:
+    inset 0 1px 3px #ffffff,
+    0 3px 8px #287cf533;
+}
+.premium-sun {
+  display: grid;
+  place-items: center;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: #fff;
+  color: #287cf5;
+  font-size: 43px;
+  box-shadow: 0 10px 25px #287cf533;
+  transition: left .2s ease;
+}</code></pre></div>
+  </section>
+  <p class="hint">DRAG THE SUN MARKER TO EXPLORE DAY PROGRESS</p>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
